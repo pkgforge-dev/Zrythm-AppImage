@@ -12,6 +12,7 @@ pacman -Syu --noconfirm   \
     fmt                   \
     json-schema-validator \
     kvantum               \
+    lilv                  \
     lxqt-qtplugin         \
     onetbb                \
     pipewire-audio        \
